@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>投研 AI 助手</title>
+<link rel="stylesheet" href="vendor/gridjs-mermaid.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="title">投研 AI 助手 <span class="badge">DEMO</span></div>
+    <div class="debug">
+      <label><input type="checkbox" id="dbg-timeout"> 模拟超时</label>
+      <label><input type="checkbox" id="dbg-ratelimit"> 模拟限流</label>
+      <label><input type="checkbox" id="dbg-badjson"> 模拟非法JSON</label>
+      <button id="btn-clear">清空会话</button>
+    </div>
+  </header>
+
+  <main id="chat"></main>
+
+  <div class="chips" id="chips">
+    <button class="chip">对比一下宁德时代和比亚迪近一年的营收和毛利率</button>
+    <button class="chip">比亚迪近一年股价走势怎么样</button>
+    <button class="chip">宁德时代最近8个季度的净利润</button>
+  </div>
+
+  <footer>
+    <input id="input" placeholder="输入问题，例：对比宁德时代和比亚迪近一年的营收和毛利率" autocomplete="off">
+    <button id="btn-send">发送</button>
+    <button id="btn-stop" hidden>停止</button>
+  </footer>
+</div>
+
+<script src="vendor/gridjs.umd.js"></script>
+<script src="vendor/echarts.min.js"></script>
+<script src="js/mockData.js"></script>
+<script src="js/mockApi.js"></script>
+<script src="js/agent.js"></script>
+<script src="js/render.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
